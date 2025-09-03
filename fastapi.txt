@@ -1,0 +1,5 @@
+create a virtualenv and activate it
+
+
+fastapi used starlette
+-websocket
